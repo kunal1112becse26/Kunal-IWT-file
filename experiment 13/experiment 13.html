@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notebook Product Card</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    body {
+      width: 210mm;
+      height: 297mm;
+      margin: 0;
+      padding: 15mm;
+      font-family: Arial, sans-serif;
+      background-color: #eeeeee;
+    }
+
+    .card {
+      width: 100%;
+      height: 100%;
+      padding: 25mm;
+      border: 3px solid #333;
+      background-color: white;
+      text-align: center;
+    }
+
+    .image-box {
+      height: 65mm;
+      margin-bottom: 12mm;
+      padding: 20mm;
+      background-color: #e8efff;
+      border: 2px dashed #6680bb;
+      font-size: 24px;
+    }
+
+    h1 {
+      margin-bottom: 5mm;
+      color: #223366;
+    }
+
+    .description {
+      margin: 10mm 0;
+      line-height: 1.8;
+    }
+
+    .features {
+      margin: 10mm 0;
+      padding: 8mm;
+      border: 1px solid #cccccc;
+      background-color: #f7f7f7;
+      text-align: left;
+      line-height: 2;
+    }
+
+    .price {
+      margin: 10mm 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #228844;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 5mm;
+      padding: 12px 30px;
+      background-color: #2244aa;
+      color: white;
+      text-decoration: none;
+    }
+
+    .footer {
+      margin-top: 15mm;
+      padding-top: 8mm;
+      border-top: 1px solid #cccccc;
+      color: #555555;
+      line-height: 1.8;
+    }
+
+    @media print {
+      body {
+        background-color: white;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="image-box">Product Image</div>
+
+    <h1>Premium Notebook</h1>
+
+    <p class="description">
+      A high-quality notebook for school, college, and everyday notes.
+      Its simple design makes it useful for writing, planning, and drawing.
+    </p>
+
+    <div class="features">
+      <h2>Product Features</h2>
+      <ul>
+        <li>200 lined pages</li>
+        <li>Strong, durable cover</li>
+        <li>Compact and easy to carry</li>
+        <li>Suitable for school and college</li>
+      </ul>
+    </div>
+
+    <p class="price">$5.00</p>
+
+    <a class="button" href="#">Buy Now</a>
+
+    <div class="footer">
+      <p>Free delivery on orders over $25</p>
+      <p>Contact: store@example.com</p>
+      <p>Thank you for shopping with us!</p>
+    </div>
+  </div>
+</body>
+</html>

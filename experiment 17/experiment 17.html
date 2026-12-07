@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Creative Gallery</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+      animation: appear 1s ease;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      width: 250px;
+      padding: 15px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px #cccccc;
+
+      
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 16px #aaaaaa;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+
+      
+      transition: transform 0.3s;
+    }
+
+    
+    .card img:hover {
+      transform: scale(1.08);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: #3568c0;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+
+      
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .button:hover {
+      background-color: #20478c;
+      transform: scale(1.1);
+    }
+
+    
+    .animated-button {
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Creative Gallery</h1>
+  <p>Move your mouse over the cards, images, and buttons.</p>
+
+  <div class="gallery">
+    <div class="card">
+      <img src="https://picsum.photos/id/1015/400/250" alt="Mountain and river">
+      <h2>Mountains</h2>
+      <p>Explore beautiful mountain views.</p>
+      <a class="button" href="#">View More</a>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/id/1011/400/250" alt="Forest landscape">
+      <h2>Nature</h2>
+      <p>Enjoy peaceful scenes from nature.</p>
+      <a class="button animated-button" href="#">View More</a>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/id/1016/400/250" alt="River and mountains">
+      <h2>Adventure</h2>
+      <p>Find inspiration for your next trip.</p>
+      <a class="button" href="#">View More</a>
+    </div>
+  </div>
+</body>
+</html>

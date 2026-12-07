@@ -1,0 +1,2 @@
+Experiment Number: 8
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, heading, and basic SEO practices.
